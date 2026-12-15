@@ -10,22 +10,7 @@ namespace ReportingMaintenanceIssue.Data
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {
         }
-
-
-        //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        //{
-        //    base.OnConfiguring(optionsBuilder);
-
-        //    optionsBuilder.UseSqlServer("Server=<db-server>;Database=ReportIssue-Native;TrustServerCertificate=True;Trusted_Connection=True;");
-        //}
-
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-            base.OnConfiguring(optionsBuilder);
-
-            optionsBuilder.UseSqlServer("Server=<db-server>,1433;Database=ReportIssue-Native;Trusted_Connection=false;MultipleActiveResultSets=true;TrustServerCertificate=True;User Id=<user>;Password=<password>;Encrypt=false;");
-
-        }
+        // Connection string มาจาก appsettings.Secrets.json / appsettings.Production.Secrets.json (ตั้งค่าใน Program.cs)
 
 
 
