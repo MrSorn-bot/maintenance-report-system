@@ -105,9 +105,9 @@ builder.Services.AddSwaggerGen(options =>
 
 var app = builder.Build();
 
-// 1. ตั้งค่า PathBase (สำคัญมากสำหรับการรันบน Sub-path)
-// แก้บรรทัดนี้ใน Program.cs
-app.UsePathBase("/cs67/reactnative/sorn/ReportingMaintenanceIssue");
+// 1. ตั้งค่า PathBase สำหรับการรันบน Sub-path (ตั้งใน appsettings.json: App:PathBase)
+var pathBase = app.Configuration["App:PathBase"];
+if (!string.IsNullOrWhiteSpace(pathBase)) app.UsePathBase(pathBase);
 
 // Configure the HTTP request pipeline. 
 app.UseSwagger();

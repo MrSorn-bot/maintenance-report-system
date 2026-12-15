@@ -2,6 +2,8 @@
 
 แอปมือถือสำหรับแจ้งปัญหาพร้อมรูปภาพและปักหมุดตำแหน่งบนแผนที่ ช่างรับงานและอัปเดตสถานะได้ ผู้ดูแลมอบหมายงาน จัดการแผนก สถานที่ และหมวดปัญหา มีแดชบอร์ดสรุปผล ระบบแจ้งเตือน และให้คะแนนช่าง ผู้ใช้มี 3 บทบาท
 
+**API บนเซิร์ฟเวอร์:** https://csprojects.kru.ac.th/cs67/reactnative/sorn/ReportingMaintenanceIssue/ (แอปใช้ URL นี้เป็นค่าเริ่มต้น เปลี่ยนได้ด้วย `EXPO_PUBLIC_API_URL`)
+
 | โฟลเดอร์ | ส่วน | เทคโนโลยี |
 |---|---|---|
 | [`mobile/`](mobile) | แอปมือถือ | React Native (Expo 54) · TypeScript · Redux Toolkit · RTK Query · Formik · Maps |

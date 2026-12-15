@@ -4,8 +4,8 @@ import { Platform } from "react-native";
 // API Config
 // =========================
 // ⚠️ เช็ค IP ให้ตรงกับเครื่องที่รัน Backend นะครับ
-// ตั้ง EXPO_PUBLIC_API_URL เพื่อชี้ไป backend อื่น (เช่น http://localhost:5100) ถ้าไม่ตั้งจะใช้เซิร์ฟเวอร์มหาวิทยาลัย
-export const baseUrl = process.env.EXPO_PUBLIC_API_URL ?? "http://10.103.0.17/cs67/reactnative/sorn/ReportingMaintenanceIssue";
+// ตั้ง EXPO_PUBLIC_API_URL เพื่อชี้ไป backend อื่น (เช่น http://localhost:5100) ถ้าไม่ตั้งจะใช้เซิร์ฟเวอร์มหาวิทยาลัย (csprojects.kru.ac.th)
+export const baseUrl = process.env.EXPO_PUBLIC_API_URL ?? "https://csprojects.kru.ac.th/cs67/reactnative/sorn/ReportingMaintenanceIssue";
 export const baseUrlAPI = baseUrl + "/api/";
 
 export const userTest = '5bf701e9-b805-4770-966d-90b54e77dcec';
