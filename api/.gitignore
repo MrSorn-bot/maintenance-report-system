@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Local secrets (connection strings, JWT secret) - never commit
+**/appsettings.Secrets.json
+**/appsettings.*.Secrets.json
+
+# Files users upload at runtime
+ReportingMaintenanceIssue/wwwroot/images/*/*
+!ReportingMaintenanceIssue/wwwroot/images/*/.gitkeep

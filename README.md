@@ -13,7 +13,7 @@
 
 ```bash
 cd api/ReportingMaintenanceIssue
-# ตั้งค่า ConnectionStrings และ JWT Secret ใน appsettings.Development.json
+# คัดลอก appsettings.Secrets.example.json เป็น appsettings.Secrets.json แล้วใส่ connection string และ JWT secret
 dotnet ef database update
 dotnet run
 ```
